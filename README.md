@@ -4,7 +4,7 @@
 
 I'm a developer who loves turning ideas into reality through code.
 
-🎓 Currently pursuing **B.Tech in Computer Science & Engineering**, with an interest in software development, AI, and game development.
+🎓 Currently pursuing **B.Tech in Computer Science & Engineering**, with an interest in software development, and game development.
 
 💻 I enjoy building applications, experimenting with technologies, and exploring creative ways to solve problems.
 
